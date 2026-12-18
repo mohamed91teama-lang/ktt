@@ -47,14 +47,8 @@ import java.util.concurrent.atomic.AtomicBoolean
 
 class MainActivity : AppCompatActivity() {
 
-    companion object {
-        // SHA-256 of "1254" (matches main.py)
-        private const val SETTINGS_PASSWORD_HASH =
-            "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4".let {
-                // Compute dynamically in init to avoid typo
-                it
-            }
-    }
+    
+   
 
     private lateinit var settings: AppSettings
     private val detector = LaserDetector()
